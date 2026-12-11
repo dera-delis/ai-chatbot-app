@@ -15,8 +15,8 @@ A calm, premium chat interface that consumes the **AI Chatbot API**. Built to fe
 **Live App:**  
 [![Open App](https://img.shields.io/badge/Open%20App-Live%20Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ai-chatbot-app-three.vercel.app/)
 
-**API:**  
-[![Open API](https://img.shields.io/badge/Open%20API-Northflank-1f9d6a?style=for-the-badge)](https://p01--ai-chatbot-api--zn54zt65xhrv.code.run)
+**API ([ai-chatbot-api](https://github.com/dera-delis/ai-chatbot-api)):**  
+[![Open API](https://img.shields.io/badge/Open%20API-Live%20Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://ai-chatbot-api-taupe.vercel.app)
 
 ---
 
@@ -66,7 +66,7 @@ This frontend delivers a premium AI chat experience: sidebar navigation, history
 ## ⚙️ **Environment**
 Create `.env.local`:
 ```env
-NEXT_PUBLIC_API_URL=https://ai-chatbot-api-production-649502293238.us-central1.run.app
+NEXT_PUBLIC_API_URL=https://ai-chatbot-api-taupe.vercel.app
 ```
 
 ---
